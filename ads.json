@@ -1,1 +1,1 @@
-{"hints": true, "between": true, "every": 2}
+{"hints": true, "between": true, "every": 2, "android": "1.2", "android_least": "1.0"}
